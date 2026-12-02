@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">http_box</string>
+    <string name="input_hint">Text to serve</string>
+    <string name="serve">Serve</string>
+    <string name="nothing_to_serve">Nothing to serve</string>
+    <string name="serving_format">Serving: %1$s</string>
+    <string name="scan_hint">Scan to open on another device:</string>
+    <string name="qr_description">QR code for %1$s</string>
+    <string name="server_start_failed">Could not start the HTTP server</string>
+    <string name="no_network">No network connection found</string>
+    <string name="qr_failed">Could not generate the QR code</string>
+</resources>
